@@ -1,0 +1,14 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Environment variables (never commit API keys)
+.env
+.env.local
+
+# Logs and OS files
+*.log
+npm-debug.log*
+.DS_Store
